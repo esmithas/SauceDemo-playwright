@@ -4,7 +4,10 @@
   "main": "index.js",
   "scripts": {
     "test:dev": "cross-env NODE_ENV=dev npx cucumber-js",
-    "test:qa": "cross-env NODE_ENV=qa npx cucumber-js"
+    "test:qa": "cross-env NODE_ENV=qa npx cucumber-js",
+    "mcp:start": "node mcp-server/index.js",
+    "mcp:dev": "nodemon mcp-server/index.js",
+    "verify": "node verify-installation.js"
   },
   "keywords": [],
   "author": "",
@@ -16,9 +19,12 @@
     "@types/node": "^22.10.2",
     "fs-extra": "^11.2.0",
     "multiple-cucumber-html-reporter": "^3.8.0",
-    "ts-node": "^10.9.2"
+    "nodemon": "^3.0.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
   },
   "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
     "cross-env": "^7.0.3",
     "dotenv": "^16.4.7"
   }

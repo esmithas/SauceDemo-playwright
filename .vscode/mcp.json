@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "playwright-automation": {
+      "command": "node",
+      "args": ["mcp-server/index.js"],
+      "env": {
+        "NODE_ENV": "development"
+      }
+    }
+  }
+}
+

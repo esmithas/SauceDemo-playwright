@@ -1,0 +1,15 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/mcp-config.schema.json",
+  "mcpServers": {
+    "playwright-automation": {
+      "command": "node",
+      "args": ["mcp-server/index.js"],
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "NODE_ENV": "development"
+      },
+      "description": "Servidor MCP para automatización con Playwright - permite ejecutar tests, generar reportes y explorar el proyecto"
+    }
+  }
+}
+

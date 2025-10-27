@@ -1,0 +1,26 @@
+{
+  "name": "playwright-mcp-server",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for Playwright automation framework",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node test-mcp.js"
+  },
+  "keywords": [
+    "mcp",
+    "playwright",
+    "automation",
+    "testing",
+    "cucumber",
+    "bdd"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  }
+}
+

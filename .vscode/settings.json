@@ -1,0 +1,26 @@
+{
+  "github.copilot.advanced": {
+    "debug.overrideEngine": "mcp"
+  },
+  "mcp.servers": {
+    "playwright-automation": {
+      "command": "node",
+      "args": ["${workspaceFolder}/mcp-server/index.js"],
+      "env": {
+        "NODE_ENV": "development"
+      }
+    }
+  },
+  "files.associations": {
+    "*.feature": "cucumber"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  }
+}
+

@@ -1,0 +1,79 @@
+openapi: 3.0.3
+info:
+  title: API de Usuario
+  description: Microservicio para gestión de usuarios
+  version: 1.0.0
+servers:
+  - url: https://api.ejemplo.com/usuarios
+    description: Servidor principal
+
+paths:
+  /{id}:
+    get:
+      summary: Obtener usuario por ID
+      description: Retorna los datos de un usuario específico.
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: ID del usuario
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Usuario encontrado
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Usuario'
+        '404':
+          description: Usuario no encontrado
+
+  /:
+    post:
+      summary: Crear nuevo usuario
+      description: Crea un nuevo usuario en el sistema.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/NuevoUsuario'
+      responses:
+        '201':
+          description: Usuario creado exitosamente
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Usuario'
+        '400':
+          description: Datos inválidos
+
+components:
+  schemas:
+    Usuario:
+      type: object
+      properties:
+        id:
+          type: string
+          example: "12345"
+        nombre:
+          type: string
+          example: "Juan Pérez"
+        email:
+          type: string
+          format: email
+          example: "juan.perez@ejemplo.com"
+    NuevoUsuario:
+      type: object
+      required:
+        - nombre
+        - email
+      properties:
+        nombre:
+          type: string
+          example: "Juan Pérez"
+        email:
+          type: string
+          format: email
+          example: "juan.perez@ejemplo.com"
